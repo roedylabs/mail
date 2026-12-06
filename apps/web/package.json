@@ -26,7 +26,7 @@
     "@sveltejs/kit": "3.2.0",
     "@tabler/icons-svelte-runes": "3.52.0",
     "@tanstack/virtual-core": "3.19.11",
-    "dompurify": "3.4.18",
+    "dompurify": "3.5.0",
     "qrcode": "1.5.4",
     "svelte": "5.57.3"
   },
