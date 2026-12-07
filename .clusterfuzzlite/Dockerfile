@@ -1,6 +1,6 @@
 # Build image for ClusterFuzzLite (.github/workflows/fuzz.yml): the targets
 # in fuzz/ with libFuzzer and the sanitizers of OSS-Fuzz.
-FROM gcr.io/oss-fuzz-base/base-builder-rust@sha256:3428d0a90b1e7efbe2ba947bd1d0c9a70594986b4b6553804547f1fb24cfc92f
+FROM gcr.io/oss-fuzz-base/base-builder-rust@sha256:6f8e76ed447d22b110c981db608e20d9cd4d3a805d4276f356d28f8462314164
 
 # The image's nightly is older than the dependencies need; a fixed one keeps
 # the build reproducible.
