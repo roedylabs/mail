@@ -18,34 +18,34 @@
     "e2e": "playwright test"
   },
   "dependencies": {
-    "@fontsource-variable/nunito-sans": "5.3.0",
-    "@fontsource/young-serif": "5.3.0",
-    "@inlang/paraglide-js": "3.2.2",
+    "@fontsource-variable/nunito-sans": "5.3.1",
+    "@fontsource/young-serif": "5.3.1",
+    "@inlang/paraglide-js": "3.5.0",
     "@roedy/jmap": "workspace:*",
     "@roedy/tokens": "workspace:*",
-    "@sveltejs/kit": "3.2.0",
-    "@tabler/icons-svelte-runes": "3.52.0",
-    "@tanstack/virtual-core": "3.19.11",
-    "dompurify": "3.4.18",
+    "@sveltejs/kit": "3.5.0",
+    "@tabler/icons-svelte-runes": "3.55.0",
+    "@tanstack/virtual-core": "3.19.17",
+    "dompurify": "3.5.1",
     "qrcode": "1.5.4",
-    "svelte": "5.57.3"
+    "svelte": "5.60.2"
   },
   "devDependencies": {
-    "@inlang/plugin-message-format": "4.6.0",
-    "@playwright/test": "1.65.1",
+    "@inlang/plugin-message-format": "4.6.3",
+    "@playwright/test": "1.65.2",
     "@sveltejs/adapter-static": "4.0.1",
-    "@sveltejs/vite-plugin-svelte": "7.3.1",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@testing-library/jest-dom": "7.0.1",
     "@testing-library/svelte": "5.4.2",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@types/qrcode": "1.5.6",
     "axe-core": "4.14.1",
-    "fake-indexeddb": "6.2.8",
-    "fast-check": "4.10.2",
+    "fake-indexeddb": "6.2.9",
+    "fast-check": "4.11.0",
     "jsdom": "31.0.1",
-    "svelte-check": "4.7.8",
+    "svelte-check": "4.7.9",
     "typescript": "6.0.3",
-    "vite": "8.3.8",
-    "vitest": "5.1.0"
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
   }
 }
