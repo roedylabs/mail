@@ -1,5 +1,8 @@
 # Operating Roedy Mail
 
+> [!IMPORTANT]
+> **Roedy Mail is archived.** v0.5.0 is the last release: there will be no further updates, including security fixes. Do not set up new installations; its successor is [Roedy Webmail](https://github.com/roedylabs/webmail) behind [Roedy Hub](https://github.com/roedylabs/hub) (see the [README](../README.md#this-repository-is-archived)). This guide is kept for existing installations.
+
 > Installation with Docker Compose and a reverse proxy, configuration, initial setup, data directory, backup and restore, updates, monitoring and troubleshooting. What the individual areas of the app need is described in the guides under [`docs/setup/`](#further-guides).
 
 Roedy Mail is a single process with an embedded web app and an SQLite database. The browser speaks JMAP directly with the Stalwart servers; the backend manages app accounts, settings and the list of mail servers and issues short-lived access tokens. It is shipped as the Docker image `ghcr.io/roedylabs/mail` for `linux/amd64` and `linux/arm64`; the source code is at [github.com/roedylabs/mail](https://github.com/roedylabs/mail).
@@ -272,7 +275,7 @@ With a bind mount instead of the volume, the same works without a helper contain
 
 ## Updates
 
-Roedy Mail does not install updates by itself. It checks the public GitHub releases of `roedylabs/mail` on a schedule and reports new versions to the administrators ([`administration.md`](setup/administration.md#updates)); a GitHub token is optional and only raises the API rate limit. What changes is described in the release notes and in `CHANGELOG.md`.
+Roedy Mail does not install updates by itself. It checks the public GitHub releases of `roedylabs/mail` on a schedule and reports new versions to the administrators ([`administration.md`](setup/administration.md#updates)); a GitHub token is optional and only raises the API rate limit. What changes is described in the release notes and in `CHANGELOG.md`. Since the repository is archived, v0.5.0 stays the newest version the check reports.
 
 Versions follow 0.x: a new minor version (0.1 → 0.2) may contain migrations and operational changes, a patch version (0.1.0 → 0.1.1) fixes bugs. An update:
 

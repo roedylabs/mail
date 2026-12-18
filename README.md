@@ -6,18 +6,34 @@
 
 **A fast, lightweight, self-hosted webmail for [Stalwart](https://stalw.art) – built on JMAP.**
 
-[![CI](https://github.com/roedylabs/mail/actions/workflows/ci.yml/badge.svg)](https://github.com/roedylabs/mail/actions/workflows/ci.yml)
-[![E2E](https://github.com/roedylabs/mail/actions/workflows/e2e.yml/badge.svg)](https://github.com/roedylabs/mail/actions/workflows/e2e.yml)
-[![CodeQL](https://github.com/roedylabs/mail/actions/workflows/codeql.yml/badge.svg)](https://github.com/roedylabs/mail/actions/workflows/codeql.yml)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/roedylabs/mail/badge)](https://scorecard.dev/viewer/?uri=github.com/roedylabs/mail)
-[![Release](https://img.shields.io/github/v/release/roedylabs/mail?include_prereleases&sort=semver)](https://github.com/roedylabs/mail/releases)
+[![Status: archived](https://img.shields.io/badge/status-archived-lightgrey)](#this-repository-is-archived)
+[![Last release](https://img.shields.io/github/v/release/roedylabs/mail?include_prereleases&sort=semver&label=last%20release)](https://github.com/roedylabs/mail/releases/tag/v0.5.0)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 
-[Quick start](#quick-start) · [Walkthrough](docs/walkthrough.md) · [Documentation](docs/ops.md) · [Contributing](CONTRIBUTING.md)
+[Successor](#this-repository-is-archived) · [Walkthrough](docs/walkthrough.md) · [Documentation](docs/ops.md)
 
 <img src="docs/screenshots/mailbox-light.png" alt="Roedy Mail inbox with folders, tags and the message list" width="900">
 
 </div>
+
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.** Roedy Mail is succeeded by **[Roedy Webmail](https://github.com/roedylabs/webmail)**, the webmail of the Roedy apps, which runs behind **[Roedy Hub](https://github.com/roedylabs/hub)**. [v0.5.0](https://github.com/roedylabs/mail/releases/tag/v0.5.0) is the last release: there will be no further releases, bug fixes or security fixes.
+
+## This repository is archived
+
+Roedy Mail was built as a standalone app: it brought its own sign-in, accounts, invitations and administration. The Roedy apps now share one address and one sign-in instead:
+
+- **[Roedy Hub](https://github.com/roedylabs/hub)** is the gateway, central sign-in and home page for all Roedy apps: users, passwords, two-factor sign-in, invitations, permissions and the administration live there once, for every app.
+- **[Roedy Webmail](https://github.com/roedylabs/webmail)** succeeds Roedy Mail as an app behind the hub and keeps only what is specific to mail.
+
+What this means:
+
+- **New installations:** please do not set up Roedy Mail anymore. Roedy Hub and Roedy Webmail are in early development; watch their repositories for their first releases.
+- **Existing installations** keep working with v0.5.0, but get no updates, including security fixes. Plan to move to Roedy Webmail and Roedy Hub once they are released. The image `ghcr.io/roedylabs/mail` and the binaries of the [releases](https://github.com/roedylabs/mail/releases) stay available.
+- **Issues, discussions and pull requests** are read-only. Questions, bugs and ideas are welcome in [Roedy Webmail](https://github.com/roedylabs/webmail) and [Roedy Hub](https://github.com/roedylabs/hub); report security issues as described in [SECURITY.md](SECURITY.md).
+- **The code** stays available under the AGPL-3.0. Parts of it, such as the design tokens and shared components, live on in Roedy Hub.
+
+The rest of this README describes Roedy Mail as of its last release.
 
 ## Why Roedy Mail?
 
@@ -74,6 +90,9 @@ Roedy Mail does not proxy your mail. The backend manages app accounts, settings 
 
 ## Quick start
 
+> [!WARNING]
+> Roedy Mail is archived and gets no security fixes anymore; please do not set up new installations. This section is kept for existing ones.
+
 **Requirements:** a [Stalwart](https://stalw.art) v1.x mail server (tested with v1.1) and Docker. Prepare Stalwart once as described in [docs/setup/stalwart.md](docs/setup/stalwart.md) (CORS and an OAuth client).
 
 ```sh
@@ -106,7 +125,7 @@ ROEDY_PUBLIC_URL=http://localhost:5173 cargo run -- serve    # backend on http:/
 pnpm dev              # web app on http://localhost:5173
 ```
 
-Requires Node 26, pnpm 12 and Rust stable ([mise](https://mise.jdx.dev) installs them with `mise install`). See [CONTRIBUTING.md](CONTRIBUTING.md) for the project layout, checks, conventions and the release process.
+Requires Node 26, pnpm 12 and Rust stable ([mise](https://mise.jdx.dev) installs them with `mise install`). See [CONTRIBUTING.md](CONTRIBUTING.md) for the project layout, checks and conventions; contributions are no longer accepted here.
 
 | Part | Stack |
 |---|---|
@@ -117,9 +136,10 @@ Requires Node 26, pnpm 12 and Rust stable ([mise](https://mise.jdx.dev) installs
 
 ## Community
 
-- Questions and ideas: [Discussions](https://github.com/roedylabs/mail/discussions)
-- Bugs and feature requests: [Issues](https://github.com/roedylabs/mail/issues)
-- Security: please report vulnerabilities privately, see [SECURITY.md](SECURITY.md)
+The [issues](https://github.com/roedylabs/mail/issues) and [discussions](https://github.com/roedylabs/mail/discussions) of Roedy Mail stay readable but take no new posts.
+
+- Questions, ideas, bugs and feature requests: [Roedy Webmail](https://github.com/roedylabs/webmail) and [Roedy Hub](https://github.com/roedylabs/hub)
+- Security: see [SECURITY.md](SECURITY.md)
 - Everyone participating is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md)
 
 ## License
