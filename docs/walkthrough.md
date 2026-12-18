@@ -1,5 +1,8 @@
 # Walkthrough
 
+> [!IMPORTANT]
+> **Roedy Mail is archived** and gets no updates anymore, including security fixes. Its successor is [Roedy Webmail](https://github.com/roedylabs/webmail) behind [Roedy Hub](https://github.com/roedylabs/hub). This tour shows Roedy Mail as of its last release, v0.5.0.
+
 A guided tour of Roedy Mail: from the first start of the container through everyday use to the administration area. All screenshots show fictitious demo data; maintainers regenerate them with `just screenshots` (see [`scripts/screenshots/capture.mjs`](../scripts/screenshots/capture.mjs)).
 
 **Contents:** [Getting started](#getting-started) · [Everyday use](#everyday-use) · [Administration](#administration)

@@ -1,12 +1,9 @@
 # Contributing to Roedy Mail
 
-Thanks for your interest in Roedy Mail! Bug reports, ideas, translations, documentation and code are all welcome.
+> [!IMPORTANT]
+> **Roedy Mail is archived and no longer accepts contributions.** Development continues in [Roedy Webmail](https://github.com/roedylabs/webmail), which runs behind [Roedy Hub](https://github.com/roedylabs/hub): questions, ideas, bug reports and code are welcome there. Security vulnerabilities: see [SECURITY.md](SECURITY.md).
 
-- **Questions and ideas:** [GitHub Discussions](https://github.com/roedylabs/mail/discussions)
-- **Bugs and feature requests:** [issues](https://github.com/roedylabs/mail/issues/new/choose)
-- **Security vulnerabilities:** never in public, see [SECURITY.md](SECURITY.md)
-
-For larger changes, please open an issue or discussion first so we can agree on the approach before you invest time.
+The rest of this guide describes how Roedy Mail was developed and released, for reference and for forks.
 
 ## Development setup
 
@@ -93,7 +90,7 @@ New parsers of external input should get a property or a fuzz target; a bug foun
 
 ## Releases
 
-Maintainers release from `main` with [git-cliff](https://git-cliff.org):
+v0.5.0 was the last release; there will be no further ones. Maintainers released from `main` with [git-cliff](https://git-cliff.org):
 
 ```sh
 just release 0.2.0       # branch, version bump, CHANGELOG.md and release PR

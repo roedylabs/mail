@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Questions and ideas
-    url: https://github.com/roedylabs/mail/discussions
-    about: Ask questions and discuss ideas with the community.
+  - name: Roedy Webmail
+    url: https://github.com/roedylabs/webmail
+    about: Roedy Mail is archived. Questions, ideas and bugs belong to its successor, Roedy Webmail.
+  - name: Roedy Hub
+    url: https://github.com/roedylabs/hub
+    about: Sign-in, accounts and administration of the Roedy apps.
   - name: Security vulnerability
-    url: https://github.com/roedylabs/mail/security/advisories/new
-    about: Report security issues privately, never as a public issue.
+    url: https://github.com/roedylabs/mail/blob/main/SECURITY.md
+    about: Roedy Mail gets no security fixes anymore; see where to report issues that affect its successors.

@@ -148,7 +148,7 @@ Not in the audit log are changes to the maintenance notice, turning on maintenan
 
 ## Updates
 
-Roedy Mail checks the releases of the public repository [`roedylabs/mail`](https://github.com/roedylabs/mail/releases) on a schedule, reports new versions and notices a version change on start. **It installs nothing:** the operator installs the update as a new image.
+Roedy Mail checks the releases of the public repository [`roedylabs/mail`](https://github.com/roedylabs/mail/releases) on a schedule, reports new versions and notices a version change on start. **It installs nothing:** the operator installs the update as a new image. The repository is archived: v0.5.0 is the last release, so the check reports no newer version.
 
 - **Request:** The server only reads `GET /repos/roedylabs/mail/releases?per_page=30` on `api.github.com`. It needs outgoing HTTPS there.
 - **No requests:** Turning off "Check automatically" stops the scheduled requests to GitHub. Roedy Mail still detects the version change on start.
